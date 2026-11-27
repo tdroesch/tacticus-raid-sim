@@ -1,6 +1,6 @@
 name,damage,meleeHits,rangedHits,movement,equipment,abilities,tags
 Aethana,1887,3,0,5,Pistol,Flying:DeepStrike:PathOfCommand,
-Baldr,3370,3,0,3,Pistol:Grenade,Healer:FinalVengence:Terrifying:RitesOfMorkai:HealingBalms,
+Baldr,3370,3,0,3,Pistol:WyrdmakersHelm,Healer:FinalVengence:Terrifying:RitesOfMorkai:HealingBalms,
 Lhykhis,1617,5,5,4,Pistol:Grenade,Infiltrate:Flying:EmpyricAmbush:WhisperingWeb,
 Ragnar,1887,7,0,3,Pistol:Grenade,BeastSlayer:FinalVengence:RapidAssault:WarHowl:SagaOfTheWarriorBorn,
 Dante,1482,4,0,4,Pistol,DeepStrike:FinalVengence:Flying:RapidAssault:Terrifying:LordOfTheHost,
@@ -9,5 +9,5 @@ MaugenRa,1213,5,6,3,Maugetar,Terrifying:HeavyWeapon:Overwatch:InescapableAccurac
 Snotflogga,4044,3,0,3,Pistol:Grenade,GetStuckIn:BeastSlayer:SquigHound,
 Kharn,3370,4,0,3,Pistol:Grenade,BlessingsOfKhorne:RapidAssault:FinalVengence,
 Lucius,1752,6,0,4,Pistol:Grenade,ThrillSeekers:Parry,
-Shiron,808,3,6,3,Pistol:Grenade,ThrillSeekers:HeavyWeapon:SuppressiveFire:TerrifyingCrescendo,
-AunShi,1752,5,0,3,Pistol:Grenade,InspiredToGreatness:SereneUnifier,
+Shiron,808,3,6,3,Pistol:IntoxicatingElixir,ThrillSeekers:HeavyWeapon:SuppressiveFire:TerrifyingCrescendo,
+AunShi,1752,5,0,3,Fidelity:Grenade,InspiredToGreatness:SereneUnifier,
