@@ -1,5 +1,10 @@
-name,critChance,critDamage
-Pistol,35,1561
-Sword,25,2185
-Knife,20,2727
-Grenade,6,521
+name,critChance,critDamage,hasAbility
+Pistol,35,1561,f
+Sword,25,2185,f
+Knife,20,2727,f
+Grenade,6,521,f
+MosterSlayerOfCaliban,40,1367,t
+Maugetar,35,1561,t
+Fidelity,35,1561,t
+WyrdmakersHelm,6,521,t
+IntoxicatingElixir,6,521,t
